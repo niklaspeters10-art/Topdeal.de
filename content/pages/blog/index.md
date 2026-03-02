@@ -1,26 +1,26 @@
 ---
-title: Blog
+title: Deals
 slug: /blog
-numOfPostsPerPage: 8
+numOfPostsPerPage: 9
 enableSearch: true
 topSections:
   - title:
-      text: Featured Post
+      text: Aktuelle Top-Deals
       color: text-dark
       type: TitleBlock
-    subtitle: This is the subtitle
+    subtitle: Handverlesen, geprüft und transparent erklärt.
     posts:
-      - content/pages/blog/top-ten-lessons-we-learned.md
+      - content/pages/blog/apple-airpods-pro-topdeal.md
     showThumbnail: true
     showExcerpt: true
     showDate: true
-    showAuthor: true
+    showAuthor: false
     variant: big-list
     colors: bg-light-fg-dark
     styles:
       self:
         padding:
-          - pt-28
+          - pt-24
           - pb-0
           - pl-4
           - pr-4
@@ -31,11 +31,11 @@ styles:
   title:
     textAlign: center
 seo:
-  metaTitle: Blog - Demo site
+  metaTitle: Deals – Topdeal
   metaDescription: >-
-    This is the blog of the demo site where we post about technology, product,
-    and design.
-  socialImage: /images/img-placeholder.svg
+    Entdecke handverlesene Amazon-Deals mit echtem Mehrwert. Täglich geprüft und
+    transparent erklärt.
+  socialImage: /images/main-hero.jpg
   type: Seo
 type: PostFeedLayout
 bottomSections: []
@@ -46,7 +46,7 @@ postFeed:
   showThumbnail: true
   showExcerpt: true
   showDate: true
-  showAuthor: true
+  showAuthor: false
   actions: []
   elementId: null
   variant: three-col-grid

@@ -1,16 +1,16 @@
 {
     "logo": {
         "url": "/images/logo-white.svg",
-        "altText": "Logo light",
+        "altText": "Topdeal Logo",
         "type": "ImageBlock"
     },
-    "text": "A description of your brand",
+    "text": "Topdeal steht für seriöse, geprüfte Amazon-Angebote mit echtem Mehrwert.",
     "primaryLinks": {
-        "title": "Product",
+        "title": "Topdeal",
         "links": [
             {
-                "label": "Features",
-                "altText": "Features page",
+                "label": "Startseite",
+                "altText": "Startseite",
                 "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -18,38 +18,17 @@
                 "type": "Link"
             },
             {
-                "label": "Pricing",
-                "url": "/pricing",
+                "label": "Über uns",
+                "altText": "Über uns",
+                "url": "/ueber-uns",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Documentation",
-                "url": "/",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            }
-        ],
-        "type": "FooterLinksGroup"
-    },
-    "secondaryLinks": {
-        "title": "Company",
-        "links": [
-            {
-                "label": "Careers",
-                "altText": "careers page",
-                "url": "/careers",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            },
-            {
-                "label": "Blog",
+                "label": "Deals",
+                "altText": "Deals",
                 "url": "/blog",
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -59,51 +38,50 @@
         ],
         "type": "FooterLinksGroup"
     },
-    "socialLinks": [
-        {
-            "altText": "GitHub link",
-            "url": "https://github.com/netlify",
-            "icon": "github",
-            "type": "Social"
-        },
-        {
-            "altText": "Twitter link",
-            "url": "https://twitter.com/netlify",
-            "icon": "twitter",
-            "type": "Social"
-        },
-        {
-            "altText": "LinkedIn link",
-            "url": "https://www.linkedin.com/company/netlify",
-            "icon": "linkedin",
-            "type": "Social"
-        },
-        {
-            "altText": "Email link",
-            "url": "/",
-            "icon": "mail",
-            "type": "Social"
-        }
-    ],
+    "secondaryLinks": {
+        "title": "Rechtliches",
+        "links": [
+            {
+                "label": "Impressum",
+                "altText": "Impressum",
+                "url": "/impressum",
+                "icon": "arrowRight",
+                "iconPosition": "right",
+                "style": "secondary",
+                "type": "Link"
+            },
+            {
+                "label": "Datenschutz",
+                "altText": "Datenschutz",
+                "url": "/datenschutz",
+                "icon": "arrowRight",
+                "iconPosition": "right",
+                "style": "secondary",
+                "type": "Link"
+            }
+        ],
+        "type": "FooterLinksGroup"
+    },
+    "socialLinks": [],
     "legalLinks": [
         {
-            "label": "Terms",
-            "url": "/",
+            "label": "Impressum",
+            "url": "/impressum",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",
             "type": "Link"
         },
         {
-            "label": "Privacy",
-            "url": "/",
+            "label": "Datenschutz",
+            "url": "/datenschutz",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",
             "type": "Link"
         }
     ],
-    "copyrightText": "Powered by [Netlify](https://www.netlify.com/)\n",
+    "copyrightText": "© Topdeal. Alle Rechte vorbehalten.\n",
     "colors": "bg-dark-fg-light",
     "type": "Footer"
 }
